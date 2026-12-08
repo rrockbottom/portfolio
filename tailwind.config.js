@@ -22,6 +22,9 @@ export default {
         display: ['"Space Grotesk"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         accent: ['Sora', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        condensed: ['"League Gothic"', 'Impact', 'ui-sans-serif', 'sans-serif'],
+        geist: ['Geist', 'Inter', 'ui-sans-serif', 'sans-serif'],
+        'geist-mono': ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
