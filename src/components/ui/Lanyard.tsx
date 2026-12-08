@@ -322,7 +322,17 @@ export function Lanyard() {
     const s = sim.current
     const length = ropeRef.current
 
-    if (!s.dragging) {
+    if (s.dragging) {
+      // Holding the pointer still should bleed off momentum, otherwise the
+      // badge keeps swinging on release as if it had just been thrown.
+      if (performance.now() - s.lastTime > 45) {
+        const settle = Math.exp(-16 * dt)
+        s.vx *= settle
+        s.vy *= settle
+        s.thetaVel *= settle
+        s.spinVel *= settle
+      }
+    } else {
       s.idleClock += dt
       s.idleTime += dt
 
