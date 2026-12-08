@@ -30,3 +30,4 @@ qa
 *.sw?
 
 .vercel
+.env*
