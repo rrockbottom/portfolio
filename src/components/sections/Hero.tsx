@@ -128,7 +128,7 @@ export function Hero({ onStartProject }: { onStartProject: () => void }) {
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1440px] flex-col px-5 sm:px-8 lg:block lg:px-12">
         {/* Lanyard badge — hangs from the top edge */}
-        <div className="relative z-20 mx-auto w-full max-w-[340px] shrink-0 lg:absolute lg:left-1/2 lg:top-0 lg:w-[330px] lg:-translate-x-1/2">
+        <div className="relative z-20 mx-auto w-full max-w-[300px] shrink-0 sm:max-w-[320px] lg:absolute lg:left-1/2 lg:top-0 lg:w-[318px] lg:max-w-none lg:-translate-x-1/2">
           <motion.div
             initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -28 }}
             animate={{ opacity: 1, y: 0 }}
@@ -147,7 +147,7 @@ export function Hero({ onStartProject }: { onStartProject: () => void }) {
           {/* Location stamp */}
           <motion.div
             variants={item}
-            className="relative z-20 mt-2.5 flex justify-center lg:absolute lg:left-12 lg:top-[55%] lg:mt-0 lg:justify-start"
+            className="relative z-20 mt-9 flex justify-center lg:absolute lg:left-12 lg:top-[55%] lg:mt-0 lg:justify-start"
           >
             <div className="inline-flex items-stretch overflow-hidden border border-white/10 bg-black/35 backdrop-blur-sm">
               <span className="grid w-10 place-items-center bg-brand text-ink sm:w-11">
