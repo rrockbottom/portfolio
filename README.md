@@ -90,7 +90,7 @@ vite.config.ts                 SITE_URL injection + sitemap/robots generation
 - Text `#FFFFFF` / `#B5B5B5`, borders `#333333`
 - Headings: Space Grotesk · Body: Inter · Card microtype: Geist / Geist Mono
 - Hero display: League Gothic, oversized and clipped at the fold
-- Signature interaction: cinematic hanging ID pass — orange lanyard, metal clip and split ring, deep-teal card with an “R” monogram, punch slot and barcode. Grab the card to swing it on a damped pendulum (throw velocity carries through, then it settles), with pointer parallax, glare and a gentle idle sway. Pointer and touch supported; respects `prefers-reduced-motion` (static).
+- Signature interaction: cinematic hanging ID pass — orange lanyard, metal clip and split ring, deep-teal card with an “R” monogram, punch slot and barcode. The badge is driven by a small rope simulation: it drops in from above on load, follows the pointer's drag direction (no opposite-direction snap), can be lifted so the strap compresses and the card tilts, then falls back and settles with a slight overshoot. Includes pointer parallax, glare and a very gentle idle sway. Pointer and touch supported; respects `prefers-reduced-motion` (static).
 - Motion: scroll reveals, accordion, filters, hover states — all respect `prefers-reduced-motion`
 
 Inspired by the interactive lanyard concept in the [Lanyard Designer template](https://www.framer.com/marketplace/templates/lanyard-designer/); the implementation here is original to ROCKBOTTOM and uses the studio's own branding and monogram rather than a stock portrait.

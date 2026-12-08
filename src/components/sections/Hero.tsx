@@ -40,14 +40,14 @@ export function Hero({ onStartProject }: { onStartProject: () => void }) {
 
   const group: Variants = {
     hidden: {},
-    show: { transition: { staggerChildren: 0.08, delayChildren: 0.4 } },
+    show: { transition: { staggerChildren: 0.06, delayChildren: 0.1 } },
   }
 
   const item: Variants = reduceMotion
-    ? { hidden: { opacity: 0 }, show: { opacity: 1, transition: { duration: 0.5 } } }
+    ? { hidden: { opacity: 0 }, show: { opacity: 1, transition: { duration: 0.4 } } }
     : {
-        hidden: { opacity: 0, y: 20 },
-        show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
+        hidden: { opacity: 0, y: 14 },
+        show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] } },
       }
 
   return (
@@ -129,13 +129,7 @@ export function Hero({ onStartProject }: { onStartProject: () => void }) {
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1440px] flex-col px-5 sm:px-8 lg:block lg:px-12">
         {/* Lanyard badge — hangs from the top edge */}
         <div className="relative z-20 mx-auto w-full max-w-[300px] shrink-0 sm:max-w-[320px] lg:absolute lg:left-1/2 lg:top-0 lg:w-[318px] lg:max-w-none lg:-translate-x-1/2">
-          <motion.div
-            initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -28 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <Lanyard />
-          </motion.div>
+          <Lanyard />
         </div>
 
         <motion.div
@@ -205,9 +199,9 @@ export function Hero({ onStartProject }: { onStartProject: () => void }) {
         {/* Oversized brand name — the hero's editorial anchor */}
         <div className="relative z-0 mt-auto w-full overflow-hidden pt-4 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:pt-0">
           <motion.h1
-            initial={reduceMotion ? { opacity: 0 } : { y: '35%', opacity: 0 }}
+            initial={reduceMotion ? { opacity: 0 } : { y: '18%', opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 1.15, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.85, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="whitespace-nowrap text-center font-condensed text-[clamp(5.6rem,24.5vw,23rem)] uppercase leading-[0.72] tracking-[-0.005em] text-white"
           >
             ROCK<span className="text-brand">BOTTOM</span>
